@@ -1,0 +1,19 @@
+{
+  "name": "Jyotirmoy Borah",
+  "bio": "Aspiring Developer | Open Source Beginner | Vibe Coder",
+  "tags": ["Open Source", "JavaScript", "Python", "AI"],
+  "socials": [
+    {
+      "icon": "FaGithub",
+      "url": "https://github.com/Rvk30"
+    }
+  ],
+  "links": [
+    {
+      "group": "Follow me",
+      "name": "GitHub: Let's collaborate",
+      "url": "https://github.com/Rvk30",
+      "icon": "FaGithub"
+    }
+  ]
+}
